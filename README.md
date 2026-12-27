@@ -21,25 +21,25 @@ Hospital leadership often deals with fragmented Excel/CSV exports, slow manual r
 > Save your 7 images inside a `screenshots/` folder in the repository root using the filenames below (or update the `src` paths to match your files).
 
 ### 1. Home Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Home Page.png" alt="Home Page" width="100%" />
+<img src="screenshots/Home_Page.png" alt="Home Page" width="100%" />
 
 ### 2. Overview Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Overview Page.png" alt="Overview Page" width="100%" />
+<img src="screenshots/Overview_Page.png" alt="Overview Page" width="100%" />
 
 ### 3. Patient Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Patient Page.png" alt="Patient Page" width="100%" />
+<img src="screenshots/Patient_Page.png" alt="Patient Page" width="100%" />
 
 ### 4. Doctor Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Doctor Page.png" alt="Doctor Page" width="100%" />
+<img src="screenshots/Doctor_Page.png" alt="Doctor Page" width="100%" />
 
 ### 5. Hospital Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Hospital Page.png" alt="Hospital Page" width="100%" />
+<img src="screenshots/Hospital_Page.png" alt="Hospital Page" width="100%" />
 
 ### 6. Finance Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Finance Page.png" alt="Finance Page" width="100%" />
+<img src="screenshots/Finance_Page.png" alt="Finance Page" width="100%" />
 
 ### 7. Staff Page
-<img src="D:\Raghav\SpeedUpInfo Tech\PowerBI\Project_1\photos\Staff Page.png" alt="Staff Page" width="100%" />
+<img src="screenshots/Staff_Page.png" alt="Staff Page" width="100%" />
 
 ---
 
