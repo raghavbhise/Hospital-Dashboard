@@ -18,8 +18,6 @@ Hospital leadership often deals with fragmented Excel/CSV exports, slow manual r
 
 ## 🖼️ Dashboard Screenshots
 
-> Save your 7 images inside a `screenshots/` folder in the repository root using the filenames below (or update the `src` paths to match your files).
-
 ### 1. Home Page
 <img src="screenshots/Home_Page.png" alt="Home Page" width="100%" />
 
